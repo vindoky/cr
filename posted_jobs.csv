@@ -1,4 +1,38 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"AI Agent Engineer (Remote, Heredia)",Full-time,,1 - 2 Years,"Garabito, Puntarenas, Costa Rica",Advertising Services,2026-12-20,2027-03-21,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As AI Agent Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://cr.linkedin.com/jobs/view/ai-agent-engineer-remote-heredia-at-blacksmith-agency-4504530310,2027-03-21,
 "LLM Applications Engineer (Remote, San Jose)",Full-time,,1 - 2 Years,"Garabito, Puntarenas, Costa Rica",Advertising Services,2026-11-30,2027-03-21,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As LLM Applications Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
 
 We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
@@ -4962,26 +4996,3 @@ We build full-stack AI solutions powered by deep industry, process and engineeri
 From strategy to deployment, we help global enterprises move from AI ambition to AI impact and stay ahead in a fast-changing world.
 
 See how at cognizant.ai | Follow us @cognizant",https://cr.linkedin.com/jobs/view/consulting-manager-change-management-transformation-and-program-strategy-at-cognizant-4502302411,2027-03-19,
-Operador Técnico de Producción,Full-time,Master's Degree,,"Heredia, Costa Rica",Administration & Operations,2026-12-08,2027-03-19,"Naturaleza del puesto: Ejecutar labores de operación de máquinas y equipos de producción que requieren conocimientos técnicos de nivel intermedio. Controlar, accionar y vigilar el funcionamiento de los equipos bajo su responsabilidad, realizando los ajustes básicos necesarios para asegurar la continuidad del proceso y obtener los productos requeridos, cumpliendo con los estándares establecidos de calidad, cantidad y productividad. Principales Responsabilidades Operación del proceso.
-• Operar las máquinas de fabricación de tubos de acuerdo con las órdenes de producción y procedimientos establecidos.
-• Controlar y vigilar el funcionamiento de la máquina durante el proceso productivo.
-• Realizar los ajustes básicos de la máquina de acuerdo con las medidas y especificaciones del producto.
-• Supervisar continuamente el proceso para asegurar la correcta fabricación del tubo.
-• Mantener la continuidad del proceso productivo, informando oportunamente cualquier anomalía o desviación. Cambio y ajuste de rodillería
-• Coordinar y ejecutar el cambio de rodillería de acuerdo con las medidas y características del producto a fabricar.
-• Realizar los ajustes necesarios de la rodillería para garantizar el correcto formado del tubo.
-• Verificar el correcto funcionamiento de la máquina después del cambio de rodillería.
-• Informar al supervisor o responsable correspondiente cuando se presenten problemas durante el cambio o ajuste. Control de calidad
-• Verificar las dimensiones y características del producto durante el proceso.
-• Realizar mediciones utilizando los instrumentos establecidos, tales como cinta métrica, pie de rey y otros equipos de medición.
-• Identificar y separar producto que presente desviaciones respecto a las especificaciones establecidas.
-• Reportar oportunamente defectos, variaciones o condiciones que puedan afectar la calidad del producto.
-• Mantener la identificación y trazabilidad del material durante el proceso. Producción y documentación
-• Cumplir con las cantidades y tiempos establecidos en el programa de producción.
-• Registrar correctamente la información generada durante el proceso productivo.
-• Completar los documentos y registros de producción de manera clara, legible y oportuna.
-• Verificar que la materia prima utilizada corresponda con la orden de producción.
-• Reportar cantidades producidas, desperdicios, reprocesos y cualquier incidencia del proceso. Capacidad Técnica y Atención al Detalle Interpretar medidas, especificaciones y características básicas del producto. Utilizar correctamente los instrumentos de medición requeridos. Comprender la relación entre los ajustes de la máquina y las características finales del producto. Detectar variaciones en el proceso mediante la observación y medición. Mantener concentración durante la operación y los cambios de producto. Requisitos: EDUCACION: Noveno año de secundaria aprobado. Deseable bachillerato de secundaria o formación técnica relacionada con producción, mecánica, metalurgia o áreas afines. EXPERIENCIA: Experiencia mínima de 1 año en procesos de producción industrial. Deseable experiencia en operación de maquinaria industrial, procesos de conformado de metales o fabricación de tubos y perfiles. Deseable experiencia en cambio y ajuste de rodillería o herramientas de conformado. Experiencia en el uso de instrumentos básicos de medición.",http://sisacr-impresion.com,https://cr.linkedin.com/company/soluciones-integrales-de-importaci%C3%B3,Soluciones Integrales de Importación,https://sisacr-impresion.com/wp-content/uploads/2024/10/logo_sisacr.png,Information Technology,,,http://sisacr-impresion.com,,"Soluciones Integrales de Importación S.A. ahora conocida como SISA es una empresa familiar costarricense fundada en el año 2003, respaldada por una experiencia con más de 21 años en el mercado.
-
-Inicialmente orientada a la importación y distribución de metales, repuestos industriales y equipos de laboratorio, la compañía se ha destacado por ofrecer productos de calidad internacional.
-Phone: (506) 2263-2915",https://cr.linkedin.com/jobs/view/operador-t%C3%A9cnico-de-producci%C3%B3n-at-soluciones-integrales-de-importaci%C3%B3n-4503495711,2027-03-19,
