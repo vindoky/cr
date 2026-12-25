@@ -1,4 +1,19 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Incident Support Associate,Full-time,,,"San José, Costa Rica",Customer Service,2026-12-17,2027-03-25,"What’s the opportunity? We’re looking for an Incident Support Associate to join our Operations team and help protect payment performance for our top merchants across markets. You’ll monitor local partner performance, identify approval-rate deviations, and coordinate timely incident response. By working closely with providers and internal teams, you’ll help resolve issues and keep stakeholders informed. You’ll also improve monitoring and reporting processes, identifying opportunities to automate repetitive work and reduce manual effort and errors. What will you be doing? Monitor and supervise local partner performance, identifying deviations in approval rates for top merchants across markets. Attend to monitoring alerts, assess their urgency, and help improve alert quality and coverage. Follow established escalation policies and procedures to ensure incidents are handled efficiently. Analyze incident metrics, prepare reports, and identify opportunities to improve incident response and performance. Track incidents and communicate clear, timely updates to relevant internal and external stakeholders. Coordinate with providers to ensure issues receive the appropriate attention and urgency. Work with Operations and Customer Success to investigate incidents, agree on next steps, and support resolution. Identify opportunities to automate monitoring, reporting, and incident workflows; collaborate on tools, scripts, or integrations that reduce manual work and errors. What skills do you need? Ability to stay calm and effective during service disruptions, prioritize competing issues, and assess urgency in line with escalation policies. Strong communication skills, including the ability to explain technical issues to technical and non-technical audiences. Hands-on experience with data analysis and reporting tools such as Kibana, Looker, or New Relic, and working knowledge of SQL. A methodical, service-oriented approach, with self-learning ability and a commitment to the responsibilities of the role. An automation mindset: interest in identifying process improvements and experience or willingness to work with tools and workflows that reduce repetitive tasks. Advanced English (mandatory) and fluent written and verbal Spanish; Portuguese is a plus. Availability for the required schedule: 12-hour shifts on Saturdays and Sundays, plus two 8-hour shifts between Monday and Friday, with flexibility to support incident management as needed.",https://dlocal.com/careers,https://uy.linkedin.com/company/dlocal,dLocal,https://dlocal.com/assets/images/static/dMore-logo.svg,,,,https://dlocal.com/,,"Estamos reduciendo la brecha de procesamiento de pagos entre empresas globales y economías emergentes en África, Asia y América Latina. Contamos con más de 900 métodos de pago en más de 40 países.
+
+Nos enfocamos incansablemente en servir a nuestros clientes y consolidar nuestra posición como la solución de infraestructura preferida para comerciantes globales en mercados emergentes.
+
+Con la capacidad de aceptar métodos de pago locales y facilitar el pago transfronterizo en todo el mundo, nuestros comerciantes alcanzan a miles de millones de consumidores desatendidos en los mercados de alto crecimiento de África, Asia y América Latina. 
+
+dLocal ofrece las soluciones de pago ideales para el comercio global:
+
+- Payins: Acepte pagos a traves de métodos de pago locales
+- Payouts: Envíe fondos transfronterizos de manera simple y eficaz
+- dLocal para Plataformas: Unifique la solución de pago de su plataforma
+
+Más de 600 empresas confían en dLocal para aceptar más de 900 métodos de pago locales en mercados emergentes y emitir millones de pagos a sus contratistas, socios y vendedores en todo el mundo. El concepto ""One dLocal"" de dLocal ofrece emitir y recibir pagos, gestionar pagos para marketplaces y emitir tarjetas locales a través de una API directa, una plataforma y un contrato.",https://cr.linkedin.com/jobs/view/incident-support-associate-at-dlocal-4504050081,2027-03-25,"6,00 US$
+ -
+ 8,00 US$"
 Especialista en Entrada de Datos (Remoto),Full-time,Master's Degree,,"Garabito, Puntarenas, Costa Rica",Environmental Services,2026-12-25,2027-03-25,"El Puesto Forma parte de un equipo remoto que mantiene limpios y completos los listados de contactos, productos y operaciones. Tus Tareas Actualizar direcciones y teléfonos cuando un cliente cambia sus datos Mantener al día el estado de pedidos y solicitudes en el sistema Guardar los archivos terminados con el nombre y la fecha correctos Cotejar cada dato ingresado con el documento original Ordenar documentos digitales en las carpetas asignadas Requisitos Constancia en tareas que requieren concentración Manejo básico de computadora y hojas de cálculo Facilidad para comprender instrucciones escritas Modalidad de Trabajo Modalidad remota de tiempo completo con capacitación inicial en línea, para residentes en Costa Rica.",http://www.glencanyon.org/work-with-us,https://www.linkedin.com/company/glen-canyon-institute,Glen Canyon Institute,http://glencanyon.org/wp-content/uploads/2024/08/gci-logo.png,Environmental Services,1996,Nonprofit,http://www.glencanyon.org,"Salt Lake City, UT","With the help of environmental visionary David Brower, Glen Canyon Institute (GCI) was founded in 1996 to restore Glen Canyon and a free-flowing Colorado River. GCI is a nonprofit organization working to educate the public and decision makers, advocate science-based public policy, and organize positive citizen activism. GCI has more than 1,500 members and activists from across the United States and beyond, and has generated nationwide discussion about this important issue.
 Phone: (801) 363-4450",https://cr.linkedin.com/jobs/view/especialista-en-entrada-de-datos-remoto-at-glen-canyon-institute-4504240616,2027-03-25,"1500,00 US$
  -
@@ -5258,37 +5273,3 @@ If you are looking for:
 That is the work we do.",https://cr.linkedin.com/jobs/view/digital-marketing-project-manager-remote-alajuela-at-blacksmith-agency-4504538020,2027-03-21,"1500,00 US$
  -
  2000,00 US$"
-"AI Agent Engineer (Remote, Heredia)",Full-time,,1 - 2 Years,"Garabito, Puntarenas, Costa Rica",Advertising Services,2026-12-20,2027-03-21,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As AI Agent Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
-
-We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
-
-Our work sits at the intersection of:
-• Website strategy, design, and development
-• Search engine optimization built for long term compounding growth
-• Paid media tied directly to cost per acquisition and revenue
-• Analytics and reporting leadership can trust
-
-We are often brought in when:
-• A website redesign is overdue and revenue performance matters
-• SEO or PPC spend lacks accountability or clarity
-• Marketing data is inconsistent, incomplete, or unreliable
-• Internal teams need a strong external partner, not another vendor
-
-How we work:
-• Strategy before execution
-• Clear ownership and accountability
-• Fewer tools, cleaner data
-• Decisions driven by evidence, not opinions
-
-Who we work best with:
-• Teams focused on long term ROI over short term tactics
-
-Blacksmith Agency is intentionally selective.
-We are not built for churn, volume, or vanity metrics.
-
-If you are looking for:
-• A website that supports revenue, not just branding
-• Marketing channels that work together, not in silos
-• Clear answers to where growth is coming from and why
-
-That is the work we do.",https://cr.linkedin.com/jobs/view/ai-agent-engineer-remote-heredia-at-blacksmith-agency-4504530310,2027-03-21,
