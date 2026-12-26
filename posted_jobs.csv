@@ -1,4 +1,38 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Senior AI Engineer (Remote, Cartago)",Full-time,,1 - 2 Years,"Garabito, Puntarenas, Costa Rica",Advertising Services,2026-12-22,2027-03-26,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As Senior AI Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://cr.linkedin.com/jobs/view/senior-ai-engineer-remote-cartago-at-blacksmith-agency-4506307203,2027-03-26,
 "AI Integration Engineer (Remote, Alajuela)",Full-time,,1 - 2 Years,"Garabito, Puntarenas, Costa Rica",Advertising Services,2026-12-24,2027-03-26,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As AI Integration Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
 
 We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
@@ -5301,12 +5335,3 @@ DHL is part of DHL Group.
 
 Privacy notice
 https://group.dhl.com/en/data-protection.html",https://cr.linkedin.com/jobs/view/associate-devops-engineer-at-dhl-4505131315,2027-03-22,
-ASISTENTE COORDINADOR (A) TIENDA/ ABARROTES CONSUMO / WALMART SAN SEBASTIAN,Full-time,,,"San José, Costa Rica",Retail,2026-11-27,2027-03-22,"Descripción: Administrar el área de Cajas de la tienda, asegurando la exactitud en el manejo de los valores y el nivel de servicio al cliente. Descripción: Administrar los procesos de los diferentes departamentos de la tienda por medio de la coordinación de la aplicación de procedimientos preestablecidos. Funciones: Administrar, coordinar y supervisar el trabajo y procesos operativos del área de abarrotes para ofrecer a los clientes el mejor servicio y lograr las metas de ventas, rotación de inventario, gastos, etc. Debe garantizar el correcto surtido, rotulación, presentación, fechas de vencimiento, entre otros de los abarrotes y cuidado personal. Supervisar la rotación de la mercadería en el piso de ventas, y coordinar el llenado de la planta cada vez que se requiera. Garantizar la correcta exhibición del producto al cliente, en cuanto a limpieza, precio, presentación, fecha de vencimiento, etc. Revisar y realizar el surtido de los artículos que se encuentran en Cross Merchandising (mercadeo cruzado), según la categoría. Verificar y asegurar el surtido y acomodo de los artículos Never be Out, y en caso de faltantes respetar los lineamientos establecidos. Requisitos: Título de Universidad de la Carrera de Administración de Empresas, Administración de Negocios, Mercadeo o carrera afín. Experiencia en puestos similares. Microsoft, Office, Certificado de Manipulación de Alimentos (Preferible). Salario:₡565. 400.",https://bit.ly/3IBowlZ/content/careers/us/en/home/careers-areas/Military,https://www.linkedin.com/company/walmart,Walmart,https://bit.ly/3IBowlZ/_next/image?url=https%3A%2F%2Fcms.careers.walmart.com%2Fcontent%2Fdam%2Fcareers%2Fglobal%2Fhome-logo-white-2026.svg&w=16&q=75,Retail,1962,Public Company,https://bit.ly/3IBowlZ,"Bentonville, Arkansas","More than 60 years ago, Sam Walton opened the first Walmart in Rogers, Arkansas. Today, we’re a people-led, tech-powered omnichannel retailer dedicated to helping people save money and live better all around the world.
-
-Our 2.1 million associates are the engine behind what we do — serving customers and members in communities spanning 19 countries, in stores and clubs, online and through a supply chain built for speed and scale.
-
-We’re committed to creating clear pathways for associates to learn, grow and advance. Whether you’re starting your first job or bringing years of experience, you’ll find room to grow, learn new skills and build a career with purpose. We’re proud to invest in our people and foster a culture grounded in respect, integrity, service and striving for excellence.
-
-Recognized as a Fortune 100 Best Companies to Work For® (2025) and Great Place To Work®-Certified™ , we’re proud of what we’re building together.",https://cr.linkedin.com/jobs/view/asistente-coordinador-a-tienda-abarrotes-consumo-walmart-san-sebastian-at-walmart-4502699073,2027-03-22,"900.000,00 CRC
- -
- 1.000.000,00 CRC"
